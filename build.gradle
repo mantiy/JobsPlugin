@@ -12,9 +12,10 @@ repositories {
 }
 
 dependencies {
-    // اگه گریدل این نسخه رو پیدا نکرد، آخرین بیلد ۲۶.۳ رو از صفحه‌ی PaperMC بذار
     compileOnly 'io.papermc.paper:paper-api:26.3.build.242-stable'
-    compileOnly 'com.github.MilkBowl:VaultAPI:1.7'
+    compileOnly('com.github.MilkBowl:VaultAPI:1.7') {
+        transitive = false
+    }
 }
 
 java {
